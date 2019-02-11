@@ -1,0 +1,1 @@
+I am working on blog which is initially created on simple blogger templet, Now i am looking for customize website for blog to put all my content in desired manner, Blog is based on  [Hindi Shayari](https://www.nextcenturywriter.com/?m=0)and Social Articles. So Please help to create a custom page for blogger.
